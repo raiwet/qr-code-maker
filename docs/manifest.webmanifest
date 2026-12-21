@@ -1,0 +1,29 @@
+{
+	"id": "/qr-code-maker/",
+	"name": "QR Code Maker",
+	"short_name": "QR Code Maker",
+	"description": "Make a QR code and save it as an SVG or PNG, right on your device.",
+	"start_url": "/qr-code-maker/",
+	"scope": "/qr-code-maker/",
+	"display": "standalone",
+	"background_color": "#ffffff",
+	"theme_color": "#b3206e",
+	"icons": [
+		{
+			"src": "icon.png",
+			"sizes": "192x192",
+			"type": "image/png"
+		},
+		{
+			"src": "icon-512.png",
+			"sizes": "512x512",
+			"type": "image/png"
+		},
+		{
+			"src": "icon-maskable.png",
+			"sizes": "512x512",
+			"type": "image/png",
+			"purpose": "maskable"
+		}
+	]
+}
