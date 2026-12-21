@@ -1,0 +1,38 @@
+/* The tool's own colours. look.js swaps in the site's when you come from raiwet.ca. */
+:where(html) { --brand: #b3206e; }
+@media (prefers-color-scheme: dark) { :where(html) { --brand: #ff8fc4; } }
+.fields { margin: 1.2rem 0; }
+.fields > * + * { margin-top: 1rem; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.tick { display: flex !important; align-items: center; gap: 0.6rem; font-weight: 400 !important; }
+.tick input { flex: none; width: 1.4rem; height: 1.4rem; margin: 0; accent-color: var(--brand); }
+
+/* The preview sits on white in both modes, like paper, unless you pick another background */
+.preview { display: flex; justify-content: center; margin: 1.5rem 0 1rem; padding: 1rem 0 1.4rem; }
+.preview:not(:has(svg)) { padding: 1rem; border-radius: 20px; background: var(--pill-bg); }  /* nothing to show yet */
+/* A soft glow in the scheme colour, like the QR code on the Contact page, so the white code shows against a white page */
+.preview svg { display: block; width: 100%; max-width: 280px; height: auto; border-radius: 16px; box-shadow: 0 8px 22px color-mix(in srgb, var(--brand) 25%, transparent); }
+@media (prefers-color-scheme: dark) { .preview svg { box-shadow: 0 8px 15px color-mix(in srgb, var(--brand) 35%, transparent); } }
+.preview p { margin: 5.5rem 1rem; text-align: center; }
+.preview.clear svg { background: repeating-conic-gradient(#d4d4d4 0 25%, #ffffff 0 50%) 0 0 / 20px 20px; }  /* see-through */
+
+.look { display: grid; gap: 1.2rem; margin: 1.5rem 0 0; }
+.colours { display: flex; flex-wrap: wrap; align-items: center; gap: 0.8rem 1.6rem; }
+.colours label { display: flex; align-items: center; gap: 0.6rem; margin: 0; font-weight: 400; }
+.colours input[type="color"] { width: 44px; height: 44px; padding: 0; border: 0; border-radius: 12px; background: none; cursor: pointer; }
+.colours input[type="color"]::-webkit-color-swatch-wrapper { padding: 0; }
+.colours input[type="color"]::-webkit-color-swatch { border: 1px solid rgba(128, 128, 128, 0.45); border-radius: 12px; }
+.colours input[type="color"]::-moz-color-swatch { border: 1px solid rgba(128, 128, 128, 0.45); border-radius: 12px; }
+/* No background: the colour stays, greyed out, ready for when you untick it */
+.colours label.off { color: color-mix(in srgb, var(--text-muted) 45%, var(--bg)); }
+.colours label.off input { opacity: 0.35; cursor: default; }
+.colours label.off input::-webkit-color-swatch { border-color: color-mix(in srgb, var(--brand) 45%, var(--bg)); }
+.colours label.off input::-moz-color-swatch { border-color: color-mix(in srgb, var(--brand) 45%, var(--bg)); }
+/* On a computer: what goes in on the left, the code beside it */
+@media (min-width: 960px) {
+	main.tool { max-width: calc(900px + 50px); }
+	#form { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); column-gap: 3rem; align-items: start; }
+	#form > * { grid-column: 1; }
+	#form > .out { grid-column: 2; grid-row: 1 / span 20; position: sticky; top: 1.5rem; }
+	#form > .out .preview { margin-top: 0; }
+}

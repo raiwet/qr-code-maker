@@ -1,1 +1,32 @@
-# qr-code-maker
+# QR Code Maker
+
+QR codes for links, Wi-Fi, contacts and text, in your colours, saved as SVG or PNG.
+
+Live at **[raiwet.ca/qr-code-maker](https://raiwet.ca/qr-code-maker/)**, served by GitHub Pages from `docs/`.
+
+## Files
+
+| File | What it is |
+| --- | --- |
+| `docs/index.html` | The page |
+| `docs/style.css` | This tool's own styles |
+| `docs/qr.js` | What goes in the code, and drawing it |
+| `docs/app.js` | The page itself |
+| `docs/qrcode.js` | The QR code library (see qrcode-LICENSE.txt) |
+| `docs/icon.svg`, `docs/icon.png` | Its icon (the PNG is for home screens) |
+
+## Shared files
+
+It also loads a few files shared by all the tools from the main site, by dated release.
+This one uses **2026-12**:
+
+- `/assets/tools/2026-12/tool.css` and `scroll.css`: the base look and scroll bars
+- `/assets/tools/2026-12/look.js`: the site's look when opened from raiwet.ca
+- `/assets/tools/2026-12/popup.css` and `popup.js`: the Guide pop-up
+
+To move it to a newer release, change `2026-12` in `docs/index.html` and check the
+tool still looks and works right. Details are in the main site's
+`docs/assets/tools/README.md`.
+
+Your data is saved in the browser on raiwet.ca, so it isn't affected by which repo
+serves the page.
