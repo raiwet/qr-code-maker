@@ -1,4 +1,6 @@
 /* The tool's own colours. look.js swaps in the site's when you come from raiwet.ca. */
+@layer tool {  /* after the shared layers, before states (see tool.css) */
+
 :where(html) { --brand: #b3206e; }
 @media (prefers-color-scheme: dark) { :where(html) { --brand: #ff8fc4; } }
 .code-fields { margin: 1.2rem 0; }
@@ -31,4 +33,6 @@
 	#form > * { grid-column: 1; }
 	#form > .result { grid-column: 2; grid-row: 1 / span 20; position: sticky; top: 1.5rem; }
 	#form > .result .preview { margin-top: 0; }
+}
+
 }
