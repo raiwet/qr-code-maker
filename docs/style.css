@@ -2,9 +2,7 @@
 :where(html) { --brand: #b3206e; }
 @media (prefers-color-scheme: dark) { :where(html) { --brand: #ff8fc4; } }
 .code-fields { margin: 1.2rem 0; }
-.code-fields > * + * { margin-top: 1rem; }
-.check { display: flex !important; align-items: center; gap: 0.6rem; font-weight: 400 !important; }
-.check input { flex: none; width: 1.4rem; height: 1.4rem; margin: 0; accent-color: var(--brand); }
+.code-fields > * + *:not(.check) { margin-top: 1rem; }
 
 /* The preview sits on white in both modes, like paper, unless you pick another background */
 .preview { display: flex; justify-content: center; margin: 1.5rem 0 1rem; padding: 1rem 0 1.4rem; }
