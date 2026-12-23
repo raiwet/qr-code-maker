@@ -72,7 +72,7 @@
 					<div><label for="ssid">Network name</label><input id="ssid" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></div>
 					<div id="wifi-pass"><label for="pass">Password</label><input id="pass" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></div>
 					<div><label for="security">Security</label><select id="security"><option value="WPA">WPA, WPA2 or WPA3 (most networks)</option><option value="WEP">WEP (very old)</option><option value="nopass">No password</option></select></div>
-					<label class="tick"><input type="checkbox" id="hidden-net"> Hidden network</label>
+					<label class="check"><input type="checkbox" id="hidden-net"> Hidden network</label>
 				</div>
 
 				<div class="fields" data-kind="contact" hidden>
@@ -93,7 +93,7 @@
 					<div><label for="message">Message</label><textarea id="message" rows="3"></textarea></div>
 				</div>
 
-				<div class="out">
+				<div class="result">
 					<div class="preview" id="preview"><p class="muted">Your QR code will show up here.</p></div>
 					<p class="status" id="status" role="status"></p>
 
@@ -107,7 +107,7 @@
 					</div>
 
 				</div>
-				<div class="look">
+				<div class="style-options">
 					<fieldset>
 						<legend>Shape</legend>
 						<div class="choices">
@@ -121,7 +121,7 @@
 						<div class="colours">
 							<label><input type="color" id="fg" value="#000000"> Code</label>
 							<label id="bg-label"><input type="color" id="bg" value="#ffffff"> Background</label>
-							<label class="tick"><input type="checkbox" id="clear"> No background</label>
+							<label class="check"><input type="checkbox" id="clear"> No background</label>
 						</div>
 					</fieldset>
 					<fieldset>

@@ -4,8 +4,8 @@
 .fields { margin: 1.2rem 0; }
 .fields > * + * { margin-top: 1rem; }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-.tick { display: flex !important; align-items: center; gap: 0.6rem; font-weight: 400 !important; }
-.tick input { flex: none; width: 1.4rem; height: 1.4rem; margin: 0; accent-color: var(--brand); }
+.check { display: flex !important; align-items: center; gap: 0.6rem; font-weight: 400 !important; }
+.check input { flex: none; width: 1.4rem; height: 1.4rem; margin: 0; accent-color: var(--brand); }
 
 /* The preview sits on white in both modes, like paper, unless you pick another background */
 .preview { display: flex; justify-content: center; margin: 1.5rem 0 1rem; padding: 1rem 0 1.4rem; }
@@ -16,7 +16,7 @@
 .preview p { margin: 5.5rem 1rem; text-align: center; }
 .preview.clear svg { background: repeating-conic-gradient(#d4d4d4 0 25%, #ffffff 0 50%) 0 0 / 20px 20px; }  /* see-through */
 
-.look { display: grid; gap: 1.2rem; margin: 1.5rem 0 0; }
+.style-options { display: grid; gap: 1.2rem; margin: 1.5rem 0 0; }
 .colours { display: flex; flex-wrap: wrap; align-items: center; gap: 0.8rem 1.6rem; }
 .colours label { display: flex; align-items: center; gap: 0.6rem; margin: 0; font-weight: 400; }
 .colours input[type="color"] { width: 44px; height: 44px; padding: 0; border: 0; border-radius: 12px; background: none; cursor: pointer; }
@@ -33,6 +33,6 @@
 	main.tool { max-width: calc(900px + 50px); }
 	#form { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); column-gap: 3rem; align-items: start; }
 	#form > * { grid-column: 1; }
-	#form > .out { grid-column: 2; grid-row: 1 / span 20; position: sticky; top: 1.5rem; }
-	#form > .out .preview { margin-top: 0; }
+	#form > .result { grid-column: 2; grid-row: 1 / span 20; position: sticky; top: 1.5rem; }
+	#form > .result .preview { margin-top: 0; }
 }
