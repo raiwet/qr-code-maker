@@ -1,9 +1,8 @@
 /* The tool's own colours. look.js swaps in the site's when you come from raiwet.ca. */
 :where(html) { --brand: #b3206e; }
 @media (prefers-color-scheme: dark) { :where(html) { --brand: #ff8fc4; } }
-.fields { margin: 1.2rem 0; }
-.fields > * + * { margin-top: 1rem; }
-.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.code-fields { margin: 1.2rem 0; }
+.code-fields > * + * { margin-top: 1rem; }
 .check { display: flex !important; align-items: center; gap: 0.6rem; font-weight: 400 !important; }
 .check input { flex: none; width: 1.4rem; height: 1.4rem; margin: 0; accent-color: var(--brand); }
 
@@ -30,7 +29,6 @@
 .colours label.off input::-moz-color-swatch { border-color: color-mix(in srgb, var(--brand) 45%, var(--bg)); }
 /* On a computer: what goes in on the left, the code beside it */
 @media (min-width: 960px) {
-	main.tool { max-width: calc(900px + 50px); }
 	#form { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); column-gap: 3rem; align-items: start; }
 	#form > * { grid-column: 1; }
 	#form > .result { grid-column: 2; grid-row: 1 / span 20; position: sticky; top: 1.5rem; }
