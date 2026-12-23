@@ -1,7 +1,7 @@
 {
 	"name": "qr-code-maker",
 	"private": true,
-	"description": "Tests for the QR Code Maker (the tool itself is plain files in docs/, served by GitHub Pages)",
+	"description": "Tests for the QR Code Maker (the tool itself is plain files in ../docs/, served by GitHub Pages)",
 	"scripts": {
 		"test": "playwright test"
 	},

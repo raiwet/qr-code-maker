@@ -7,7 +7,7 @@
 	Everything happens on your device. What you type is never sent or saved, and
 	the Content-Security-Policy below stops the page from making data requests.
 
-	qrcode.js works out the pattern (MIT License, see qrcode-LICENSE.txt). The
+	qrcode.js works out the pattern (MIT License, see qrcode-LICENSE.txt beside it). The
 	drawing is done here.
 -->
 <html lang="en">
@@ -24,22 +24,22 @@
 		<meta property="og:url" content="https://raiwet.ca/qr-code-maker/">
 		<meta property="og:title" content="QR Code Maker">
 		<meta property="og:description" content="Make a QR code and save it as an SVG or PNG, right on your device.">
-		<meta property="og:image" content="https://raiwet.ca/qr-code-maker/share.png">
+		<meta property="og:image" content="https://raiwet.ca/qr-code-maker/assets/png/share.png">
 		<meta property="og:image:width" content="1200">
 		<meta property="og:image:height" content="630">
 		<meta property="og:image:alt" content="QR Code Maker icon">
 		<meta name="twitter:card" content="summary_large_image">
 
-		<link rel="icon" type="image/png" sizes="192x192" href="icon.png">  <!-- home screens need a PNG -->
-		<link rel="icon" type="image/svg+xml" href="icon.svg">
-		<link rel="apple-touch-icon" href="icon.png">
+		<link rel="icon" type="image/png" sizes="192x192" href="assets/png/icon.png">  <!-- home screens need a PNG -->
+		<link rel="icon" type="image/svg+xml" href="assets/svg/icon.svg">
+		<link rel="apple-touch-icon" href="assets/png/icon.png">
 		<link rel="manifest" href="manifest.webmanifest">  <!-- installable as an app -->
 		<meta name="theme-color" content="#b3206e">
 		<link rel="stylesheet" href="/assets/css/projects/2026-12-23/scroll.css">
 		<link rel="stylesheet" href="/assets/css/projects/2026-12-23/tool.css">
 		<link rel="stylesheet" href="/assets/css/projects/2026-12-23/popup.css">
 		<script defer src="/assets/js/projects/2026-12-23/popup.js"></script>  <!-- the Guide pop-up -->
-		<link rel="stylesheet" href="style.css">
+		<link rel="stylesheet" href="assets/css/style.css">
 		<script src="/assets/js/projects/2026-12-23/store.js"></script>  <!-- a second copy of what's saved on this device -->
 		<script src="/assets/js/projects/2026-12-23/look.js"></script>  <!-- the site's look, when opened from raiwet.ca -->
 		<script src="/assets/js/projects/2026-12-23/remember.js" data-remember="kind"></script>  <!-- after a refresh: the same tab, and the same place on the page -->
@@ -50,7 +50,7 @@
 		<nav class="nav" id="site-nav" data-logo></nav>
 
 		<main class="tool">
-			<img class="logo" src="icon.svg" alt="">
+			<img class="logo" src="assets/svg/icon.svg" alt="">
 			<h1>QR Code Maker</h1>
 
 			<form id="form">
@@ -171,9 +171,9 @@
 			</dialog>
 		</main>
 
-		<script src="qrcode.js"></script>  <!-- works out the pattern -->
-		<script src="qr.js"></script>
+		<script src="assets/js/qrcode.js"></script>  <!-- works out the pattern -->
+		<script src="assets/js/qr.js"></script>
 
-		<script src="app.js"></script>
+		<script src="assets/js/app.js"></script>
 	</body>
 </html>

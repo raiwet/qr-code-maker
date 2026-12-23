@@ -9,11 +9,11 @@ Live at **[raiwet.ca/qr-code-maker](https://raiwet.ca/qr-code-maker/)**, served 
 | File | What it is |
 | --- | --- |
 | `docs/index.html` | The page |
-| `docs/style.css` | This tool's own styles |
-| `docs/qr.js` | What goes in the code, and drawing it |
-| `docs/app.js` | The page itself |
-| `docs/qrcode.js` | The QR code library (see qrcode-LICENSE.txt) |
-| `docs/icon.svg`, `docs/icon.png` | Its icon (the PNG is for home screens) |
+| `docs/assets/css/style.css` | This tool's own styles |
+| `docs/assets/js/qr.js` | What goes in the code, and drawing it |
+| `docs/assets/js/app.js` | The page itself |
+| `docs/assets/js/qrcode.js` | The QR code library (see qrcode-LICENSE.txt) |
+| `docs/assets/svg/icon.svg`, `docs/assets/png/icon.png` | Its icon (the PNG is for home screens) |
 
 ## Tests
 
@@ -22,6 +22,7 @@ The tests check that it opens without errors, can be installed, works offline, o
 To run them on your own computer (needs Node):
 
 ```
+cd tests
 git clone https://github.com/raiwet/raiwet.github.io .site
 npm ci
 npx playwright install chromium
