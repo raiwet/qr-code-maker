@@ -4,6 +4,14 @@ QR codes for links, Wi-Fi, contacts and text, in your colours, saved as SVG or P
 
 Live at **[raiwet.ca/qr-code-maker](https://raiwet.ca/qr-code-maker/)**, served by GitHub Pages from `docs/`.
 
+## Before relying on it
+
+- **Always scan it before printing a stack.** It doesn't check that a code in your colours can be read.
+- **A code can't be changed or switched off later.** It holds the link or text itself.
+- **Anyone who scans a Wi-Fi code can read the password.**
+- **The toughness levels (about 7, 15 and 30%) are the QR standard's,** and only a rough guide to how much dirt or damage a printed one can take.
+- **The 2 cm size is a rule of thumb,** not from a standard.
+
 ## Files
 
 | File | What it is |
